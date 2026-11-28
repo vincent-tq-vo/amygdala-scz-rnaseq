@@ -2,7 +2,7 @@
 
 Code for: Vo, V. *Decreased KCNAB1, HAPLN1 and clustered protocadherin expression in the postmortem amygdala in schizophrenia* (manuscript in preparation).
 
-All analyses were run in R 4.6.1 on macOS. Package versions are given in Methods 2.2 of the manuscript, and each figure script and the primary analysis script save a `sessionInfo` file next to their output.
+All analyses were run in R 4.6.1 on macOS. Package versions are given in Methods 2.2 and Supplementary Table S26 of the manuscript, and each figure script and the primary analysis script save a `sessionInfo` file next to their output.
 
 ## 1. Install the R packages
 
