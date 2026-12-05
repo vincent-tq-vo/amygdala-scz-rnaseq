@@ -2,7 +2,7 @@
 
 Code for: Vo, V. *Decreased KCNAB1, HAPLN1 and clustered protocadherin expression in the postmortem amygdala in schizophrenia* (manuscript in preparation).
 
-All analyses were run in R 4.6.1 on macOS. Package versions are given in Methods 2.2 and Supplementary Table S26 of the manuscript, and each figure script and the primary analysis script save a `sessionInfo` file next to their output.
+All analyses were run in R 4.6.1 on macOS. Package versions are given in Methods 2.2 and Supplementary Table S25 of the manuscript, and each figure script and the primary analysis script save a `sessionInfo` file next to their output.
 
 ## 1. Install the R packages
 
@@ -57,7 +57,7 @@ Run each script in a fresh R session. Script 01 must run first and script 02 sec
 | `09_robustness_rescoring_and_artifacts.R` | Scores the 20 genes in the six covariate models with the prespecified criteria; count-distribution checks | `~/Desktop/Sensitivity_analyses/` | Methods 2.4, Table 3, Supplementary Tables S3 and S16 |
 | `10_FOXH1_CD160_donor_check.R` | High-expressing donors for *FOXH1* and *CD160*; overlapping genes | `~/Desktop/Sensitivity_analyses/` | Methods 2.4, Section 3.5, Supplementary Table S3 |
 | `11_overlap_and_donor_consistency.R` | *FOXH1*/*KIFC2* overlap; donors below the control median and the lowest control value for the four robust decreased genes | `~/Desktop/Sensitivity_analyses/` | Sections 3.3 and 3.5 |
-| `12_blood_adjusted_GO.R` | GO enrichment after adjustment for the blood score | `~/Desktop/Sensitivity_analyses/` | Discussion, Supplementary Table S25 |
+| `12_blood_adjusted_GO.R` | GO enrichment after adjustment for the blood score | `~/Desktop/Sensitivity_analyses/` | Discussion, Supplementary Table S24 |
 | `13_shrinkage_estimators.R` | apeglm (both optimizers) and ashr fold changes compared with the normal prior | console | Methods 2.3, Table 3 |
 | `14_full_cohort_46_donors.R` | All 46 donors; 40 adults with sex, age and trauma-related death as covariates | `~/Desktop/Sensitivity_analyses/` | Methods 2.4, Section 3.3, Table 3 |
 | `15_blood_score_correlations.R` | Blood score by group and by cause of death | console | Methods 2.4 |
@@ -72,7 +72,7 @@ Run each script in a fresh R session. Script 01 must run first and script 02 sec
 | `24_brainspan_developmental_statistics.R` | Region-stratified regressions on donor-level values and pooled mixed model with a donor random intercept | `~/Desktop/Sensitivity_analyses/BrainSpan/` | Methods 2.7, Section 3.6, Supplementary Tables S21–S23 |
 | `25_single_nucleus_celltype_tables.R` | Mean expression of the 20 genes per cell type and donor; peak cell type per gene | `~/Desktop/Sensitivity_analyses/SingleNucleus/` | Methods 2.6, Sections 3.4–3.5, Supplementary Tables S18–S20 |
 | `26_cohort_balance_and_Chang_overlap.R` | Group comparison of age, pH, PMI, drug-related death, substance use and smoking; overlap with the 761 genes of Chang et al. (2017) | `~/Desktop/Sensitivity_analyses/` | Methods 2.1, Sections 3.1–3.2, Supplementary Table S7 |
-| `27_Zhang_2026_independent_cohort.R` | Prespecified comparison with Zhang et al. (2026), chance expectation and direction agreement | `~/Desktop/Sensitivity_analyses/` | Methods 2.4, Discussion, Supplementary Table S24 |
+| `27_Zhang_2026_independent_cohort.R` | Prespecified comparison with Zhang et al. (2026), chance expectation and direction agreement | `~/Desktop/Sensitivity_analyses/` | Not reported in the manuscript |
 | `28_Carlyle_proteome_age_trends.R` | Detection floor and Spearman age correlations of amygdala protein abundance in Carlyle et al. (2017) | `~/Desktop/Sensitivity_analyses/` | Methods 2.7, Section 3.6 |
 
 ### `figures/`
