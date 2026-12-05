@@ -10,11 +10,11 @@
 ## Genes are matched by Ensembl gene ID (version suffix removed). Their tested set is taken as
 ## the rows with a gene symbol (15,812 genes; the 128 rows without a symbol are excluded).
 ## Chance expectation = 19 x (nominally significant / tested) x 0.5.
-## Manuscript: Methods 2.4, Discussion, Supplementary Table S24
+## Manuscript: not reported in the manuscript
 ## Input: Table_S1.xlsx from the Zhang et al. supplementary zip
 ##        (sbae193_suppl_supplementary_figures_s1-s5_tables_s1-s4.zip) and All_Tables.xlsx,
 ##        both on the Desktop or in Downloads
-## Output: ~/Desktop/Sensitivity_analyses/Zhang_2026_check.csv (Supplementary Table S24)
+## Output: ~/Desktop/Sensitivity_analyses/Zhang_2026_check.csv
 ## Run in a fresh R session.
 ## ============================================================
 suppressPackageStartupMessages(library(readxl))

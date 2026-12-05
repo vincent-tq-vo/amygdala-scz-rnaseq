@@ -8,7 +8,7 @@
 ##        4. size-matched check: the same number of top genes from each model,
 ##           so lower power in the blood model cannot be mistaken for a lost signal
 ## Input:  Salmon quantification files for the 27 analyzed samples and tx2gene.csv
-## Output: ~/Desktop/Sensitivity_analyses/bloodGO_term_comparison.csv (Supplementary Table S25)
+## Output: ~/Desktop/Sensitivity_analyses/bloodGO_term_comparison.csv (Supplementary Table S24)
 ##         and bloodGO_term_comparison_size_matched.csv
 ## Runtime: about 5-10 min
 ## ============================================================
